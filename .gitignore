@@ -1,0 +1,33 @@
+# Build artifacts
+*.o
+*.d
+matrix/matrix
+matrix_view/matrix_view
+
+# Data files
+*.bin
+*.bmp
+
+# Editor files
+*.swp
+*.swo
+*~
+*.bak
+
+# IDE
+.vscode/
+.idea/
+.externalToolBuilders/
+.settings/
+.project
+.cproject
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SVN
+.svn/
+
+# Frames output
+frames/
